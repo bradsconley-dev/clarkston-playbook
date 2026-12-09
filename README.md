@@ -2,7 +2,7 @@
 
 An offline basketball play designer for Clarkston Wolves basketball. Draw offensive and defensive plays on the Dan Fife Fieldhouse floor, step through them, animate them and keep a playbook for each team.
 
-Version: v1.0.3-clarkston
+Version: v1.0.4-clarkston
 
 ## Features
 - Half-court and full-court views on the Clarkston floor (a drawn NFHS court is available as a fallback)
@@ -10,6 +10,7 @@ Version: v1.0.3-clarkston
 - Standard diagram lines: cut, dribble, pass, screen and handoff
 - Multi-step plays with smooth animation
 - Separate playbooks for Varsity, JV and Freshman
+- Plays grouped with offense and inbounds (BLOB / SLOB) first, plus All Offense and All Defense views
 - Search, duplicate, rename, reorder and delete plays
 - Backup and restore as a JSON file, save each step as a PNG, and print
 
