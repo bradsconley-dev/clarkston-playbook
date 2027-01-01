@@ -1,6 +1,6 @@
 // Clarkston Playbook service worker – bump VERSION with every index.html release.
-const VERSION='v1.0.8';
-const CACHE='cl-pb-'+VERSION; // cl-pb-v1.0.8
+const VERSION='v1.0.9';
+const CACHE='cl-pb-'+VERSION; // cl-pb-v1.0.9
 const ASSETS=['./','./index.html','./manifest.webmanifest','./icons/icon-192.png','./icons/icon-512.png','./icons/icon-maskable-512.png','./icons/apple-touch-icon.png'];
 // Firebase SDK and Google sign-in always go to the network, never the cache.
 const BYPASS=/(^|\.)(gstatic\.com|googleapis\.com|firebaseapp\.com|firebaseio\.com|google\.com|googleusercontent\.com)$/;
